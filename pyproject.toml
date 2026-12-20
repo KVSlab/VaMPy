@@ -7,6 +7,7 @@ version = "1.0.4"
 description = "Automated and objective tools used to prepare, run, and analyze vascular morphologies."
 authors = [{ name = "Henrik A. Kjeldsberg", email = "henriakj@simula.no" }]
 license = { file = "LICENSE" }
+classifiers = ["License :: OSI Approved :: GNU Lesser General Public License v3 or later (LGPLv3+)"]
 readme = "README.md"
 dependencies = [
     'numpy',

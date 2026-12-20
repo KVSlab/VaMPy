@@ -46,9 +46,11 @@ performing a computational fluid dynamic simulation in a vascular body.
 
 Licence
 -------
-VaMPy is licensed under the GNU GPL, version 3 or (at your option) any later version.
+VaMPy is licensed under the GNU LGPL, version 3 or (at your option) any later version.
+Some files are licensed differently; see [LICENSE](LICENSE) for details.
+Versions released before this change were licensed under the GNU GPL, version 3 or later.
 
-VaMPy is Copyright (2018-2023) by the authors.
+VaMPy is Copyright (2018-2026) by the authors.
 
 Authors
 -------
