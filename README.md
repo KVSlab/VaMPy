@@ -1,7 +1,7 @@
 # VaMPy - Vascular Modeling Pypeline
 
 _________________
-[![GPL-3.0](https://img.shields.io/github/license/hkjeldsberg/vampy)](LICENSE)
+[![LGPL-3.0](https://img.shields.io/github/license/KVSlab/vampy)](LICENSE)
 [![codecov](https://codecov.io/gh/KVSlab/VaMPy/branch/master/graph/badge.svg?token=M2NMX6HOSZ)](https://codecov.io/gh/KVSlab/VaMPy)
 [![CI](https://github.com/kvslab/vampy/actions/workflows/check_and_test_package.yml/badge.svg)](https://github.com/kvslab/vampy/actions/workflows/check_and_test_package.yml)
 [![GitHub pages](https://github.com/kvslab/vampy/actions/workflows/deploy_pages.yml/badge.svg)](https://github.com/kvslab/vampy/actions/workflows/deploy_pages.yml)
@@ -46,9 +46,11 @@ performing a computational fluid dynamic simulation in a vascular body.
 
 Licence
 -------
-VaMPy is licensed under the GNU GPL, version 3 or (at your option) any later version.
+VaMPy is licensed under the GNU LGPL, version 3 or (at your option) any later version.
+Some files are licensed differently; see [LICENSE](LICENSE) for details.
+Versions released before this change were licensed under the GNU GPL, version 3 or later.
 
-VaMPy is Copyright (2018-2023) by the authors.
+VaMPy is Copyright (2018-2026) by the authors.
 
 Authors
 -------
