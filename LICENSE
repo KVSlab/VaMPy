@@ -1,30 +1,28 @@
 ## License Information
 
-VaMPy is primarily licensed under the GNU General Public License Version 3 (GPLv3), as detailed below. However, some files within this project are licensed differently due to their original authors' licensing terms. These files and their respective licenses are explicitly stated here to ensure compliance.
+VaMPy is primarily licensed under the GNU Lesser General Public License Version 3 (LGPLv3), as detailed below. However, some files within this project are licensed differently due to their original authors' licensing terms. These files and their respective licenses are explicitly stated here to ensure compliance.
 
-### GNU General Public License v3 (GPLv3)
+### GNU Lesser General Public License v3 (LGPLv3)
 
-The majority of VaMPy is distributed under the terms of the GNU General Public License as published by the Free Software Foundation, version 3 of the License, or (at your option) any later version.
+The majority of VaMPy is distributed under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, version 3 of the License, or (at your option) any later version.
 
-The full text of the GNU General Public License v3 can be found in the `COPYING` file or online at:
+The LGPLv3 consists of the GNU General Public License v3 supplemented by additional permissions. The full texts can be found in the `COPYING.LESSER` and `COPYING` files, or online at:
+<https://www.gnu.org/licenses/lgpl-3.0.txt>
 <https://www.gnu.org/licenses/gpl-3.0.txt>
+
+Versions of VaMPy released before this change were distributed under the GNU General Public License v3 (GPLv3).
 
 ### Exceptions: Files Under Different Licenses
 
-#### LGPL-licensed Files
+#### Third-party LGPL-licensed Files
 
-The following files are licensed under the GNU Lesser General Public License (LGPL) Version 3 or any later version:
+The following files retain their original copyright and are licensed under the LGPLv3 or any later version:
 
 - `src/vampy/simulation/Probe.py`
   - **Copyright (C) 2011 Mikael Mortensen**
-  - Licensed under LGPLv3 or any later version
 
 - `src/vampy/simulation/Womersley.py`
   - **Copyright (C) 2010-2014 Simula Research Laboratory**
-  - Licensed under LGPLv3 or any later version
-
-The full text of the GNU Lesser General Public License v3 can be found in the `COPYING.LESSER` file or online at:
-<https://www.gnu.org/licenses/lgpl-3.0.txt>
 
 #### MIT-licensed Files
 
@@ -46,6 +44,3 @@ The full text of the MIT License can be found in the `MIT.txt` file or online at
 ### Summary
 
 By using VaMPy, you agree to comply with the licensing terms of each respective file. If you distribute or modify this software, ensure that you respect these licenses accordingly.
-
-For any questions or clarifications, please refer to the respective license texts included with this software or visit the respective license URLs provided above.
-
